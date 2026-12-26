@@ -1,6 +1,6 @@
 # TraceMe · 英文字母数字描红练习本
 
-![界面预览](og.png)
+**已上线预览：** [https://kuaileguo.com/traceme/](https://kuaileguo.com/traceme/)
 
 面向 3–7 岁儿童的离线可用描红练习本：涵盖 **26 个大写字母、26 个小写字母、0–9 数字**共 62 个字符。四线三格、标准笔顺示范、英语发音与完成鼓励，打开网页即可使用，无需安装或登录。
 
@@ -23,9 +23,10 @@
 ├── manifest.webmanifest       # PWA 应用清单
 ├── sw.js                      # Service Worker 离线缓存
 ├── _headers                   # Cloudflare Pages 缓存响应头
-├── robots.txt / sitemap.xml   # 搜索引擎配置
-├── *.png                      # PWA 图标与社交分享预览图
-└── scripts/gen_audio.py       # 音频生成脚本
+├── *.png                      # PWA 桌面图标
+├── scripts/gen_audio.py       # 音频生成脚本
+├── LICENSE                    # MIT 开源协议
+└── README.md
 ```
 
 ## 快速开始
@@ -72,6 +73,13 @@ npx wrangler pages deploy . --project-name traceme
 
 更新页面或静态资源后，如希望客户端刷新离线缓存，请递增 `sw.js` 中的 `VERSION` 常量。`_headers` 中的响应头面向 Cloudflare Pages，其他平台可按需配置等价缓存策略。
 
-## 素材说明
+## 致谢
 
-项目代码与页面资源随仓库提供；`audio/` 中的 MP3 由 Edge-TTS 合成，仅供练习与学习用途。如需公开分发或商用，请自行确认相关语音服务的使用条款。
+- 界面视觉风格与配色方案参考了 [Animal Island UI](https://github.com/guokaigdg/animal-island-ui)（MIT License），感谢作者 guokaigdg 分享这套温暖可爱的岛屿风格设计。
+- 离线音频由 [edge-tts](https://github.com/rany2/edge-tts) 生成。
+
+## 开源协议
+
+本项目采用 [MIT License](LICENSE)：**任何人都可以免费使用、复制、修改、合并、发布、分发、再授权，并可用于商业项目**，只需在副本中保留版权声明与许可文本；软件按「原样」提供，不附带任何担保。
+
+`audio/` 中的 MP3 由 Edge-TTS 合成，将其用于商业分发前请自行确认所使用语音服务的相关条款。
