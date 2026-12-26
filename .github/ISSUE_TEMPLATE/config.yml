@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 在线体验 / Live Demo
+    url: https://kuaileguo.com/traceme/
+    about: 先在线试玩，再决定是否需要反馈问题
+  - name: GitHub Pages 预览
+    url: https://nujgnoix.github.io/TraceMe/
+    about: 直接从本仓库部署的预览站点

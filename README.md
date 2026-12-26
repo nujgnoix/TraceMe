@@ -2,9 +2,13 @@
 
 [English](README.en.md) | [简体中文](README.md)
 
-**已上线预览：** [https://kuaileguo.com/traceme/](https://kuaileguo.com/traceme/)
+**已上线预览：** [https://kuaileguo.com/traceme/](https://kuaileguo.com/traceme/) ｜ **GitHub Pages：** [https://nujgnoix.github.io/TraceMe/](https://nujgnoix.github.io/TraceMe/)
 
 面向 3–7 岁儿童的离线可用描红练习本：涵盖 **26 个大写字母、26 个小写字母、0–9 数字**共 62 个字符。四线三格、标准笔顺示范、英语发音与完成鼓励，打开网页即可使用，无需安装或登录。
+
+| 字符列表 | 描摹练习 |
+| :---: | :---: |
+| ![字符列表](docs/preview.png) | ![描摹练习](docs/practice.png) |
 
 ## 功能特性
 
@@ -26,6 +30,9 @@
 ├── sw.js                      # Service Worker 离线缓存
 ├── _headers                   # Cloudflare Pages 缓存响应头
 ├── *.png                      # PWA 桌面图标
+├── docs/                      # README 预览截图
+├── .github/ISSUE_TEMPLATE/    # 反馈与纠错模板
+├── CONTRIBUTING.md            # 参与贡献说明
 ├── scripts/gen_audio.py       # 音频生成脚本
 ├── LICENSE                    # MIT 开源协议
 └── README.md / README.en.md   # 项目文档（中文 / 英文）
@@ -74,6 +81,10 @@ npx wrangler pages deploy . --project-name traceme
 ```
 
 更新页面或静态资源后，如希望客户端刷新离线缓存，请递增 `sw.js` 中的 `VERSION` 常量。`_headers` 中的响应头面向 Cloudflare Pages，其他平台可按需配置等价缓存策略。
+
+## 参与贡献
+
+欢迎提交笔顺纠错、家长使用反馈或代码改进，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## 致谢
 

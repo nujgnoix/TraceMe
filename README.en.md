@@ -2,9 +2,13 @@
 
 [English](README.en.md) | [简体中文](README.md)
 
-**Live Demo:** [https://kuaileguo.com/traceme/](https://kuaileguo.com/traceme/)
+**Live Demo:** [https://kuaileguo.com/traceme/](https://kuaileguo.com/traceme/) ｜ **GitHub Pages:** [https://nujgnoix.github.io/TraceMe/](https://nujgnoix.github.io/TraceMe/)
 
 An offline-ready tracing workbook for children aged 3–7, covering **26 uppercase letters, 26 lowercase letters, and digits 0–9** (62 characters in total). Four-line three-guide grids, stroke-order demonstrations, English pronunciation and encouragement — just open a web page, no installation or sign-up required.
+
+| Character List | Tracing View |
+| :---: | :---: |
+| ![Character List](docs/preview.png) | ![Tracing View](docs/practice.png) |
 
 ## Features
 
@@ -26,6 +30,9 @@ An offline-ready tracing workbook for children aged 3–7, covering **26 upperca
 ├── sw.js                      # Service Worker offline cache
 ├── _headers                   # Cloudflare Pages cache headers
 ├── *.png                      # PWA home screen icons
+├── docs/                      # README preview screenshots
+├── .github/ISSUE_TEMPLATE/    # Feedback & correction templates
+├── CONTRIBUTING.md            # Contribution guide
 ├── scripts/gen_audio.py       # Audio generation script
 ├── LICENSE                    # MIT License
 └── README.md / README.en.md   # Documentation (Chinese / English)
@@ -74,6 +81,10 @@ npx wrangler pages deploy . --project-name traceme
 ```
 
 When updating the page or static assets, bump the `VERSION` constant in `sw.js` to refresh clients' offline caches. `_headers` targets Cloudflare Pages; other platforms can configure equivalent cache rules.
+
+## Contributing
+
+Stroke-order corrections, parent feedback and code improvements are all welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Acknowledgments
 
