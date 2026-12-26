@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "快乐果 · 英文字母数字描红练习本",
+  "short_name": "快乐果",
+  "description": "给 3-7 岁小朋友的字母数字描红练习：26 个英文字母大小写和 0-9 数字，带笔迹示范、标准英语发音与鼓励。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#fdf3e3",
+  "theme_color": "#fdf3e3",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
