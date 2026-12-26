@@ -1,5 +1,7 @@
 # TraceMe · 英文字母数字描红练习本
 
+[English](README.en.md) | [简体中文](README.md)
+
 **已上线预览：** [https://kuaileguo.com/traceme/](https://kuaileguo.com/traceme/)
 
 面向 3–7 岁儿童的离线可用描红练习本：涵盖 **26 个大写字母、26 个小写字母、0–9 数字**共 62 个字符。四线三格、标准笔顺示范、英语发音与完成鼓励，打开网页即可使用，无需安装或登录。
@@ -26,7 +28,7 @@
 ├── *.png                      # PWA 桌面图标
 ├── scripts/gen_audio.py       # 音频生成脚本
 ├── LICENSE                    # MIT 开源协议
-└── README.md
+└── README.md / README.en.md   # 项目文档（中文 / 英文）
 ```
 
 ## 快速开始
@@ -80,6 +82,4 @@ npx wrangler pages deploy . --project-name traceme
 
 ## 开源协议
 
-本项目采用 [MIT License](LICENSE)：**任何人都可以免费使用、复制、修改、合并、发布、分发、再授权，并可用于商业项目**，只需在副本中保留版权声明与许可文本；软件按「原样」提供，不附带任何担保。
-
-`audio/` 中的 MP3 由 Edge-TTS 合成，将其用于商业分发前请自行确认所使用语音服务的相关条款。
+采用 [MIT License](LICENSE)，详见许可证文件。`audio/` 中的 MP3 由 Edge-TTS 合成，相关使用请以语音服务条款为准。
